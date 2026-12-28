@@ -19,11 +19,16 @@
 
 ## 🎧 GARV.FM
 
+
+## 🎧 GARV.FM
+
 <div align="center">
   <a href="https://garvpant07-rgb.github.io/garvpant07-rgb/">
     <img src="./assets/music.svg" width="100%" alt="Play Flashing Lights by Kanye West">
   </a>
 </div>
+
+
 
 ## 👨🏻‍💻 Project Showcase
 
