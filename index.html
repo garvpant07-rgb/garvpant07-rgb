@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GARV.FM | Flashing Lights</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse, #251039, #08050d 70%);
+  color: #d8b4fe;
+  font-family: monospace;
+}
+
+.player {
+  width: 92%;
+  max-width: 650px;
+  padding: 28px;
+  border: 1px solid #a855f7;
+  border-radius: 20px;
+  background: #100919;
+  box-shadow: 0 0 35px #9333ea44;
+}
+
+.header {
+  color: #c084fc;
+  letter-spacing: 4px;
+  border-bottom: 1px solid #542577;
+  padding-bottom: 18px;
+}
+
+.vinyl {
+  width: 170px;
+  height: 170px;
+  margin: 35px auto;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    #16101e 0px,
+    #16101e 5px,
+    #38224c 6px,
+    #16101e 8px
+  );
+  border: 2px solid #c084fc;
+  box-shadow: 0 0 30px #a855f7;
+  display: grid;
+  place-items: center;
+  animation: spin 8s linear infinite;
+}
+
+.label {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #9333ea;
+  display: grid;
+  place-items: center;
+  color: white;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+h1 {
+  text-align: center;
+  color: #f3d8ff;
+  text-shadow: 0 0 18px #a855f7;
+}
+
+.artist {
+  text-align: center;
+  color: #a78bfa;
+}
+
+iframe {
+  margin-top: 20px;
+  border: 0;
+  border-radius: 12px;
+}
+
+a {
+  color: #c084fc;
+  text-decoration: none;
+}
+
+.links {
+  text-align: center;
+  margin-top: 25px;
+  line-height: 2.5;
+}
+
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: #9676b2;
+  margin-top: 25px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vinyl { animation: none; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+  <div class="header">
+    GARV.FM // RETRO RADIO
+  </div>
+
+  <div class="vinyl">
+    <div class="label">GP</div>
+  </div>
+
+  <h1>FLASHING LIGHTS</h1>
+
+  <p class="artist">
+    KANYE WEST // GRADUATION // 2007
+  </p>
+
+  <iframe
+    src="https://open.spotify.com/embed/track/5TRPicyLGbAF2LGBFbHGvO?theme=0"
+    width="100%"
+    height="152"
+    title="Flashing Lights Spotify Player"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+  </iframe>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=cxKs2b5lRsA">
+      LISTEN ON YOUTUBE
+    </a>
+    <br>
+    <a href="https://github.com/garvpant07-rgb">
+      &lt; RETURN TO GITHUB
+    </a>
+  </div>
+
+  <div class="footer">
+    GARV.DEV // MUSIC TERMINAL V1.0
+  </div>
+
+</div>
+
+</body>
+</html>
