@@ -1,0 +1,72 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="255" viewBox="0 0 800 255">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b0712"/>
+      <stop offset="1" stop-color="#1b0c2b"/>
+    </linearGradient>
+    <clipPath id="panel">
+      <rect x="3" y="41" width="794" height="210" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2" width="796" height="251" rx="13"
+    fill="url(#bg)" stroke="#a855f7" stroke-width="2"/>
+
+  <path d="M2 40H798" stroke="#663399"/>
+
+  <circle cx="20" cy="21" r="4" fill="#ff605c"/>
+  <circle cx="34" cy="21" r="4" fill="#ffbd44"/>
+  <circle cx="48" cy="21" r="4" fill="#00ca4e"/>
+
+  <g font-family="monospace">
+    <text x="400" y="25" text-anchor="middle" font-size="12" fill="#c084fc">
+      SYSTEM.INFO // USER PROFILE
+    </text>
+
+    <text x="25" y="66" font-size="14" fill="#a855f7">garv@dev:~$ whoami</text>
+
+    <rect x="182" y="53" width="8" height="15" fill="#c084fc">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <g font-size="13" fill="#a78bfa">
+      <text x="25" y="100">NAME</text>
+      <text x="25" y="129">EDUCATION</text>
+      <text x="25" y="158">UNIVERSITY</text>
+      <text x="25" y="187">FOCUS</text>
+    </g>
+
+    <g font-size="14" fill="#e9d5ff">
+      <text x="145" y="100">Garv Pant</text>
+      <text x="145" y="129">B.Tech CSE (AI)</text>
+      <text x="145" y="158">Bennett University</text>
+      <text x="145" y="187">AI / Computer Vision / Software</text>
+    </g>
+
+    <path d="M490 65V205" stroke="#43235e"/>
+
+    <text x="515" y="85" font-size="12" fill="#a855f7">SYSTEM STATUS</text>
+
+    <circle cx="525" cy="112" r="6" fill="#4ade80">
+      <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="540" y="117" font-size="14" fill="#4ade80">ONLINE</text>
+
+    <text x="515" y="151" font-size="12" fill="#c084fc">CURRENT MODE</text>
+    <text x="515" y="176" font-size="14" fill="#e9d5ff">Learning &amp; Building</text>
+
+    <path d="M25 218H775" stroke="#43235e"/>
+
+    <text x="25" y="238" font-size="11" fill="#a855f7">[ ACCESS GRANTED ]</text>
+
+    <text x="775" y="238" text-anchor="end" font-size="11" fill="#a855f7">GARV.OS v1.0</text>
+  </g>
+
+  <g clip-path="url(#panel)">
+    <rect x="3" y="42" width="794" height="2" fill="#c084fc" opacity=".15">
+      <animate attributeName="y" from="42" to="250" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
