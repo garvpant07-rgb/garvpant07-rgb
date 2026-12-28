@@ -8,14 +8,12 @@
 ## 🖥️ SYSTEM.INFO
 
 ```text
-> garv@dev:~$ whoami
 
-  Name       : Garv Pant
-  Education  : B.Tech CSE (AI)
-  University : Bennett University
-  Interests  : AI, Computer Vision, Software
-  Status     : Learning & Building
-```
+## 🖥️ SYSTEM.INFO
+
+<div align="center">
+  <img src="./assets/system.svg" width="100%" alt="Garv Pant System Information">
+</div>
 
 ## 🎧 GARV.FM
 
