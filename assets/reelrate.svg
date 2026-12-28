@@ -1,0 +1,58 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="210" viewBox="0 0 200 210">
+  <rect x="5" y="5" width="190" height="200" rx="22"
+    fill="#200b20" stroke="#ec4899" stroke-width="2"/>
+
+  <rect x="22" y="22" width="156" height="140" rx="14"
+    fill="#3b102f"/>
+
+  <rect x="39" y="45" width="122" height="85" rx="9"
+    fill="#100810" stroke="#f472b6" stroke-width="2"/>
+
+  <circle cx="100" cy="85" r="24" fill="#db2777">
+    <animate attributeName="r" values="22;27;22"
+      dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M93 72L113 85L93 98Z" fill="white"/>
+
+  <rect x="48" y="118" width="104" height="3" rx="1.5"
+    fill="#63304c"/>
+
+  <rect x="48" y="118" width="0" height="3" rx="1.5"
+    fill="#f472b6">
+    <animate attributeName="width" values="0;104;104;0"
+      dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <defs>
+    <path id="star"
+      d="M0-8L2.5-2.5L8-2L4 2L5 8L0 5L-5 8L-4 2L-8-2L-2.5-2.5Z"/>
+  </defs>
+
+  <g fill="#fbbf24">
+    <use href="#star" x="48" y="145">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" begin="0s" repeatCount="indefinite"/>
+    </use>
+    <use href="#star" x="74" y="145">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" begin=".3s" repeatCount="indefinite"/>
+    </use>
+    <use href="#star" x="100" y="145">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" begin=".6s" repeatCount="indefinite"/>
+    </use>
+    <use href="#star" x="126" y="145">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" begin=".9s" repeatCount="indefinite"/>
+    </use>
+    <use href="#star" x="152" y="145">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" begin="1.2s" repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <text x="100" y="182" text-anchor="middle"
+    font-family="monospace" font-size="15"
+    font-weight="bold" fill="#fce7f3">ReelRate</text>
+
+  <text x="100" y="197" text-anchor="middle"
+    font-family="monospace" font-size="9"
+    fill="#f9a8d4">MOVIES &amp; ANIME</text>
+</svg>
