@@ -55,14 +55,19 @@
   <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,opencv,sqlite,git,github,vscode" alt="Tech stack">
 </div>
 
-## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/garvpant07-rgb/garvpant07-rgb/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/garvpant07-rgb/garvpant07-rgb/output/github-snake.svg" width="100%" alt="Contribution snake">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/garvpant07-rgb/garvpant07-rgb/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/garvpant07-rgb/garvpant07-rgb/output/github-snake.svg">
+    <img width="100%"
+      alt="Contribution Snake"
+      src="https://raw.githubusercontent.com/garvpant07-rgb/garvpant07-rgb/output/github-snake-dark.svg">
   </picture>
 </div>
+
 
 ---
 
