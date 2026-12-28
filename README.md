@@ -26,13 +26,16 @@
 
 ## 👨🏻‍💻 Project Showcase
 
+
 <div align="center">
-  <a href="https://github.com/garvpant07-rgb/GestureFlow"><img src="./assets/gestureflow.svg" width="18%" alt="GestureFlow"></a>
-  <a href="https://reelrate-5kay.onrender.com/"><img src="./assets/reelrate.svg" width="18%" alt="ReelRate"></a>
-  <a href="https://garvpant07-rgb.github.io/SpendWise/"><img src="./assets/spendwise.svg" width="18%" alt="SpendWise"></a>
-  <a href="https://github.com/garvpant07-rgb/socialpulse"><img src="./assets/socialpulse.svg" width="18%" alt="SocialPulse"></a>
-  <img src="./assets/clearvision.svg" width="18%" alt="ClearVision AI - Work in progress">
+  <h3>「 PROJECTS.EXE 」</h3>
+  <a href="https://github.com/garvpant07-rgb/GestureFlow"><img src="./assets/gestureflow.svg" width="24%" alt="GestureFlow"></a>
+  <a href="https://reelrate-5kay.onrender.com/"><img src="./assets/reelrate.svg" width="24%" alt="ReelRate"></a>
+  <a href="https://garvpant07-rgb.github.io/SpendWise/"><img src="./assets/spendwise.svg" width="24%" alt="SpendWise"></a>
+  <a href="https://github.com/garvpant07-rgb/socialpulse"><img src="./assets/socialpulse.svg" width="24%" alt="SocialPulse"></a>
 </div>
+
+
 
 ## 📊 GitHub Activity
 
