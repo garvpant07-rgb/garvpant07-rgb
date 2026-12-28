@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+
+  <rect x="2" y="2" width="796" height="176" rx="16"
+    fill="#100919" stroke="#a855f7" stroke-width="2"/>
+
+  <g>
+    <circle cx="91" cy="90" r="62" fill="#09070e" stroke="#a855f7"/>
+    <circle cx="91" cy="90" r="52" fill="none" stroke="#39214e"/>
+    <circle cx="91" cy="90" r="44" fill="none" stroke="#39214e"/>
+    <circle cx="91" cy="90" r="36" fill="none" stroke="#39214e"/>
+    <circle cx="91" cy="90" r="28" fill="none" stroke="#39214e"/>
+    <circle cx="91" cy="90" r="22" fill="#9333ea"/>
+    <circle cx="91" cy="90" r="4" fill="#100919"/>
+    <path d="M91 35V60" stroke="#d8b4fe" stroke-width="3"/>
+    <animateTransform attributeName="transform"
+      type="rotate" from="0 91 90" to="360 91 90"
+      dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <g font-family="monospace">
+    <text x="180" y="35" font-size="13" fill="#a855f7">
+      GARV.FM // RETRO RADIO
+    </text>
+    <text x="180" y="75" font-size="28" font-weight="bold" fill="#ead1ff">
+      FLASHING LIGHTS
+    </text>
+    <text x="180" y="100" font-size="14" fill="#b99ad9">
+      KANYE WEST | GRADUATION
+    </text>
+    <text x="180" y="160" font-size="12" fill="#c084fc">
+      CLICK TO PLAY
+    </text>
+  </g>
+
+  <g stroke="#a855f7" stroke-width="6" stroke-linecap="round">
+    <path d="M185 117V137">
+      <animate attributeName="d" values="M185 117V137;M185 124V130;M185 117V137" dur=".8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M199 124V130">
+      <animate attributeName="d" values="M199 124V130;M199 112V142;M199 124V130" dur=".6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M213 114V140">
+      <animate attributeName="d" values="M213 114V140;M213 122V132;M213 114V140" dur=".9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M227 121V133">
+      <animate attributeName="d" values="M227 121V133;M227 110V144;M227 121V133" dur=".7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M241 116V138">
+      <animate attributeName="d" values="M241 116V138;M241 124V130;M241 116V138" dur=".5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M255 124V130">
+      <animate attributeName="d" values="M255 124V130;M255 113V141;M255 124V130" dur=".8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <circle cx="730" cy="90" r="28" fill="#9333ea">
+    <animate attributeName="opacity" values="1;.6;1"
+      dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M723 77L743 90L723 103Z" fill="white"/>
+
+</svg>
