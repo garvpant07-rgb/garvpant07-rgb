@@ -6,13 +6,13 @@
   
 
 
-## 🖥️ SYSTEM.INFO
+
 
 <div align="center">
   <img src="./assets/system.svg" width="100%" alt="Garv Pant System Information">
 </div>
 
-## 🎧 GARV.FM
+
 
 <div align="center">
   <a href="https://garvpant07-rgb.github.io/garvpant07-rgb/">
