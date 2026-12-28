@@ -32,6 +32,10 @@
 </div>
 
 <div align="center">
+  <img src="./assets/cyberpunk-room.gif" width="100%" alt="Lo-fi Cyberpunk Developer Workspace">
+</div>
+
+<div align="center">
   <h3>「 GITHUB.TELEMETRY 」</h3>
 
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=garvpant07-rgb&amp;bg_color=08050d&amp;color=c084fc&amp;line=a855f7&amp;point=e9d5ff&amp;area=true&amp;area_color=63358b&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub Activity Graph">
@@ -44,8 +48,6 @@
 
   <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,opencv,sqlite,git,github,vscode&amp;perline=5&amp;theme=dark" alt="Technology Stack">
 </div>
-
-<!-- CYBERPUNK ANIMATION WILL BE ADDED HERE -->
 
 <div align="center">
   <h3>「 CONTRIBUTION.SNAKE 」</h3>
